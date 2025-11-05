@@ -1,0 +1,97 @@
+
+header {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+.menu {display: flex; margin-left: 5%; 
+text-decoration: none; color: #c4da1a;
+}
+
+
+
+.menu a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #707f00;
+ 
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+
+.menu a:hover {
+  color: #a83200;
+}
+
+
+
+
+
+
+.nav  {
+    margin-left: 5%;
+    text-align: center; color: #00a892; margin-top: 5%;
+}
+
+
+.ul1 { display: flex; margin-left: 48%;list-style: none;   margin-left: 20%; }
+
+h1{margin-top: 5%;}
+
+
+
+
+
+body { font-family : Helvetica neue, roboto ; /* police */
+}
+
+/* contour pou l'audoio bleu */
+.audio { 
+    display: flex ; justify-content: center;
+  border: 2px solid blue;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+margin-top: 5%;
+}
+.video {  margin-top: 5%;
+  display: flex ; justify-content: center;
+}
+
+
+
+#lartab { width: 15%; text-align: center;}  /*  largeur de la table*/
+
+.text {display: flex ; justify-content: center}
+
+footer {margin-top: 5%;}
+#posphoto { text-align: center;}
+/* mised en forme  de footer */
+footer {
+  margin-top: 5%;
+  text-align: center;
+  padding: 15px 0;
+  color: #555;
+  border-top: 1px solid #eee;
+}
+
+
+.donnee {
+  
+  
+  margin-bottom: 1%;
+  margin-top: 1%;
+  text-align: center;
+  padding: 1% 0;
+
+  display: flex;
+  justify-content: space-around; /* espace égal entre les éléments */
+  align-items: center; /* aligne verticalement les éléments au centre */
+
+
+}
+.bouton{
+    width: 100%;          /* prend toute la largeur du conteneur */
+    justify-content: space-around;
+}
+
+
